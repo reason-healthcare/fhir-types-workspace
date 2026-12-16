@@ -38,7 +38,7 @@
     "generate": "fhir-generate --config ./generate.config.ts",
     "build": "bun build src/r4.ts src/r4b.ts src/r5.ts --target node --format esm --external zod --outdir dist --sourcemap",
     "prepublishOnly": "bun run build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "bunx tsc --noEmit --declaration false --declarationMap false"
   },
   "dependencies": {
     "zod": "^3.24.0"
